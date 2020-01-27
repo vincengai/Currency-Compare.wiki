@@ -13,7 +13,7 @@ With this data visualization, users will better
  This app is a single screen application with nav links to my Github, LinkedIn, and the About page in regards to the algorithm behind the scoring. 
 
 
-![image](files/Users/vincengai/Desktop/Wireframe.pdf) 
+![image](https://imgur.com/3n4zXFw) 
 
 ## Architecture and Technologies 
 
