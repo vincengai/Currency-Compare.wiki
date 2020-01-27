@@ -9,3 +9,7 @@ With this data visualization, users will better
  * Toggle between different stocks and visually represent their popularity
  * With given popularity off Facebook, better help users make a better judgment in investments
 
+## Wireframe 
+ This app is a single screen application with nav links to my Github, LinkedIn, and the About page in regards to the algorithm behind the scoring. 
+
+
