@@ -12,8 +12,7 @@ With this data visualization, users will better
 ## Wireframe 
  This app is a single screen application with nav links to my Github, LinkedIn, and the About page in regards to the algorithm behind the scoring. 
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/YJLWmxX"><a href="//imgur.com/a/YJLWmxX"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
-
+https://imgur.com/3n4zXFw
 ![image](https://imgur.com/3n4zXFw) 
 
 <img src="https://imgur.com/3n4zXFw"
