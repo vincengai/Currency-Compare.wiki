@@ -13,3 +13,18 @@ With this data visualization, users will better
  This app is a single screen application with nav links to my Github, LinkedIn, and the About page in regards to the algorithm behind the scoring. 
 
 
+< > 
+
+## Architecture and Technologies 
+
+  * Javascript 
+  * D3
+  * SharedCount API 
+
+## Implementation Timeline 
+
+  ** Day 1 **
+  ** Day 2 **
+  ** Day 3 **
+  ** Day 4 **
+  ** Day 5 **
