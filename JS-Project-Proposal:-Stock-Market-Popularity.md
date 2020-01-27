@@ -1,0 +1,11 @@
+## Background ##
+
+ Stock Market Popularity is a data visualization that's based off of social media content and the amount of shares and comments it receives. This visualization is to help show the popularity of individual stocks in order to help make better predictions on investment. 
+
+## Functionality & MVP
+
+With this data visualization, users will better 
+ * See social media interactions with given stock
+ * Toggle between different stocks and visually represent their popularity
+ * With given popularity off Facebook, better help users make a better judgment in investments
+
