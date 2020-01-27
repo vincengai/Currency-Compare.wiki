@@ -15,6 +15,9 @@ With this data visualization, users will better
 
 ![image](https://imgur.com/3n4zXFw) 
 
+<img src="https://imgur.com/3n4zXFw"
+     alt="Markdown Monster icon"
+     style="float: left; margin-right: 10px;" />
 ## Architecture and Technologies 
 
   * Javascript 
