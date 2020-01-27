@@ -23,8 +23,8 @@ With this data visualization, users will better
 
 ## Implementation Timeline 
 
-  ** Day 1 **
-  ** Day 2 **
-  ** Day 3 **
-  ** Day 4 **
-  ** Day 5 **
+  ** Day 1 ** 
+   Search for API and research popular stock markets / sites 
+  ** Day 2 ** Implement proper GET requests and research D3 graphic implementations 
+  ** Day 3 ** D3 Graphic Implementation 
+  ** Day 4 ** Push to Heroku 
